@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist && cp preview.jpg dist/ && sed 's#itsavi119.github.io/Rohan-weds-sumi/#rohan-weds-sumi.vercel.app/#g' index.html > dist/index.html",
+  "outputDirectory": "dist"
+}
